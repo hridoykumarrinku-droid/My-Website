@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head> 
+<title>Professional Website</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+<style>
+body{
+    margin: 0;
+    font-family: Arial;
+    background-color: #f4f4f4;
+}
+
+/* Header */ 
+.header{
+
+
+    
+    background-color: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Menu */
+.menu{
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+.menu a{
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Content */
+.content{
+    padding: 40px;
+    text-align: center;
+}
+
+/* Card */
+.card{
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    margin: 20px;
+    display: inline-block;
+    box-shadow: 0px 0px 10px gray;
+}
+
+/* Button */
+.btn{
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+}
+
+
+.btn:hover{
+    background-color: black;
+    cursor: pointer;
+}
+
+.card{
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+*{
+    transition: 0.3s;
+}
+
+
+
+.contact{
+    background-color: white;
+    width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+    box-shadow: 0px 0px 15px gray;
+    text-align: center;
+}
+
+.contact input,
+.contact textarea{
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.contact textarea{
+    height: 100px;
+}
+
+
+
+.menu a:hover{
+    color: yellow;
+}
+
+.btn:hover{
+    background-color: black;
+    cursor: pointer;
+}
+
+
+</style>
+
+
+
+</head>
+<body>
+
+<div class="header">
+    <h1>My Website</h1>
+    <p>We Build Professional Websites</p>
+</div>
+
+<div class="menu">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Service</a>
+    <a href="#">Contact</a>
+</div>
+
+<div class="content">
+
+
+    <div class="contact">
+    <h2>Contact Us</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button class="btn">Send Message</button>
+    </form>
+</div>
+
+
+    <div class="card">
+        <h2>Web Design</h2>
+        <p>Modern and clean design</p>
+        <button class="btn">Read More</button>
+    </div>
+
+    <div class="card">
+        <h2>Development</h2>
+        <p>Fast and secure website</p>
+        <button class="btn">Read More</button>
+    </div>
+
+    <div class="card">
+        <h2>Support</h2>
+        <p>24/7 customer support</p>
+        <button class="btn">Read More</button>
+    </div>
+<img src="img/brave_screenshot_www.instagram.com.png" alt="" srcset="">
+</div>
+
+</body>
+</html>
